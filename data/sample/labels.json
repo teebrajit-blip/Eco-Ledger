@@ -1,0 +1,42 @@
+{
+  "seed": 20261201,
+  "total_batches": 144,
+  "injected_anomalies": [
+    {
+      "batch_code": "B0018",
+      "kind": "long_runtime",
+      "reason": "Runtime per unit ~2x baseline with elevated energy draw"
+    },
+    {
+      "batch_code": "B0032",
+      "kind": "long_runtime",
+      "reason": "Runtime per unit ~2x baseline with elevated energy draw"
+    },
+    {
+      "batch_code": "B0055",
+      "kind": "high_power",
+      "reason": "Average power ~1.85x rated product load"
+    },
+    {
+      "batch_code": "B0070",
+      "kind": "high_power",
+      "reason": "Average power ~1.85x rated product load"
+    },
+    {
+      "batch_code": "B0087",
+      "kind": "idle_leak",
+      "reason": "High idle leak in the hour before batch + elevated draw"
+    },
+    {
+      "batch_code": "B0106",
+      "kind": "idle_leak",
+      "reason": "High idle leak in the hour before batch + elevated draw"
+    }
+  ],
+  "quality_issues": [
+    "Duplicate reading on M2 at 2026-12-03T11:00:00Z",
+    "Unit mismatch (Wh instead of kWh) on M1 at 2026-12-04T09:15:00Z",
+    "Negative value (-5.20 kWh) on M1 at 2026-12-05T14:00:00Z",
+    "Missing 3 intervals on M1 on 2026-12-02"
+  ]
+}

@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+backend/ecoledger-api
+backend/ecoledger-seed
+*.exe
+*.test
+*.out
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
